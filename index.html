@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KaktusDoesMusic — Independent Musician</title>
+<meta name="description" content="Music portfolio — video games, film, mods and apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<div class="bg-blobs" aria-hidden="true">
+  <div class="bg-blob bg-blob--1"></div>
+  <div class="bg-blob bg-blob--2"></div>
+  <div class="bg-blob bg-blob--3"></div>
+  <div class="bg-blob bg-blob--4"></div>
+</div>
+
+<header class="hero" id="top">
+  <div class="hero__stripes">
+    <div class="hero__stripe hero__stripe--red"></div>
+    <div class="hero__stripe hero__stripe--orange"></div>
+    <div class="hero__stripe hero__stripe--gold"></div>
+  </div>
+  <div class="hero__blob hero__blob--1"></div>
+  <div class="hero__blob hero__blob--2"></div>
+  <div class="hero__blob hero__blob--3"></div>
+  <div class="container hero__body">
+    <h1 class="hero__title" id="brand-name">KaktusDoesMusic</h1>
+    <p class="hero__tagline" id="brand-tagline">Independent Musician</p>
+  </div>
+</header>
+
+<nav class="contact-panel">
+  <div class="container contact-panel__inner">
+    <div class="contact-panel__nav">
+      <a href="#videogames">Games</a>
+      <a href="#film">Film</a>
+      <a href="#mods">Mods</a>
+      <a href="#apps">Apps</a>
+    </div>
+    <div class="contact-panel__links" id="mini-contact-links"></div>
+  </div>
+</nav>
+
+<main>
+  <section class="work-section tone-a" id="videogames">
+    <div class="container work-card reveal">
+      <h2 class="work-card__heading">My music in video games</h2>
+      <div class="work-grid" data-category="videogames"></div>
+    </div>
+  </section>
+
+  <section class="work-section tone-b" id="film">
+    <div class="container work-card reveal">
+      <h2 class="work-card__heading">My music in film</h2>
+      <div class="work-grid" data-category="film"></div>
+    </div>
+  </section>
+
+  <section class="work-section tone-c" id="mods">
+    <div class="container work-card reveal">
+      <h2 class="work-card__heading">My music in mods</h2>
+      <div class="work-grid" data-category="mods"></div>
+    </div>
+  </section>
+
+  <section class="work-section tone-d" id="apps">
+    <div class="container work-card reveal">
+      <h2 class="work-card__heading">My music in apps</h2>
+      <div class="work-grid" data-category="apps"></div>
+    </div>
+  </section>
+</main>
+
+<section class="kofi-banner" id="kofi">
+  <div class="kofi-banner__inner reveal">
+    <h2>Enjoying the music?</h2>
+    <p>If you'd like to support new tracks, scores and sound design, consider buying me a coffee on Ko-fi.</p>
+    <a class="kofi-button" id="kofi-link" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M2 5h16a3 3 0 0 1 0 6h-1v2a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V5zm16 2v4h1a2 2 0 0 0 0-4h-1zM4 7v9a3 3 0 0 0 3 3h5a3 3 0 0 0 3-3V7H4z"/></svg>
+      Support on Ko-fi
+    </a>
+  </div>
+</section>
+
+<footer class="footer-contact reveal" id="contact">
+  <h2>Let's work together</h2>
+  <p class="footer-contact__sub">Open for game, film, mod and app music commissions.</p>
+  <div class="footer-contact__grid" id="full-contact-links"></div>
+  <p class="footer-contact__copyright" id="copyright"></p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

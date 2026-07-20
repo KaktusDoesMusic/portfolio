@@ -1,0 +1,55 @@
+{
+  "videogames": [
+    {
+      "id": "vg-demo-1",
+      "title": "Example Game Title",
+      "subtitle": "Original Score · 2024",
+      "description": "Placeholder entry — replace with a real project. Short description of the role played on this game (composer, additional music, sound design, etc).",
+      "image": "assets/img/placeholder-thumb.svg",
+      "link": "",
+      "embed": ""
+    },
+    {
+      "id": "vg-demo-2",
+      "title": "Another Game Example",
+      "subtitle": "Additional Music · 2023",
+      "description": "Placeholder entry — replace with a real project via the admin panel.",
+      "image": "assets/img/placeholder-thumb.svg",
+      "link": "",
+      "embed": ""
+    }
+  ],
+  "film": [
+    {
+      "id": "film-demo-1",
+      "title": "Example Short Film",
+      "subtitle": "Composer · 2024",
+      "description": "Placeholder entry — replace with a real project. Describe the film and the music's role in it.",
+      "image": "assets/img/placeholder-thumb.svg",
+      "link": "",
+      "embed": ""
+    }
+  ],
+  "mods": [
+    {
+      "id": "mod-demo-1",
+      "title": "Example Mod Name",
+      "subtitle": "For Game Name · 2023",
+      "description": "Placeholder entry — replace with a real mod project via the admin panel.",
+      "image": "assets/img/placeholder-thumb.svg",
+      "link": "",
+      "embed": ""
+    }
+  ],
+  "apps": [
+    {
+      "id": "app-demo-1",
+      "title": "Example App",
+      "subtitle": "Sound & Music · 2024",
+      "description": "Placeholder entry — replace with a real app project via the admin panel.",
+      "image": "assets/img/placeholder-thumb.svg",
+      "link": "",
+      "embed": ""
+    }
+  ]
+}

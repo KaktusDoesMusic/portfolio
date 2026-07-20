@@ -1,0 +1,17 @@
+{
+  "brand": {
+    "name": "KaktusDoesMusic",
+    "tagline": "Independent Musician"
+  },
+  "contact": {
+    "email": "your.email@example.com",
+    "kofi": "https://ko-fi.com/yourname",
+    "socials": [
+      { "label": "YouTube", "url": "https://youtube.com/@yourname" },
+      { "label": "Twitter / X", "url": "https://x.com/example" },
+      { "label": "Instagram", "url": "https://instagram.com/example" },
+      { "label": "SoundCloud", "url": "https://soundcloud.com/example" },
+      { "label": "Discord", "url": "https://discord.gg/example" }
+    ]
+  }
+}

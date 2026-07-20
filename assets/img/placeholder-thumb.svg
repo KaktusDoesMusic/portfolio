@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" width="400" height="225">
+  <rect width="400" height="225" fill="#E3B27A"/>
+  <path d="M0 150 Q100 110 200 150 T400 150 V225 H0 Z" fill="#C97A34"/>
+  <path d="M0 175 Q100 145 200 175 T400 175 V225 H0 Z" fill="#9E4E24"/>
+  <circle cx="200" cy="100" r="34" fill="#5B3A2A" opacity="0.55"/>
+  <path d="M190 84 L190 116 L216 100 Z" fill="#FBD8B8"/>
+  <text x="200" y="205" font-family="Quicksand, Arial, sans-serif" font-size="14" fill="#5B3A2A" text-anchor="middle" opacity="0.7">preview coming soon</text>
+</svg>

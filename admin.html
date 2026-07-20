@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin — KaktusDoesMusic</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="admin">
+
+<header class="admin-header">
+  <h1>KaktusDoesMusic — Admin</h1>
+  <a href="index.html">&larr; Back to site</a>
+</header>
+
+<main class="admin-main">
+
+  <section class="panel" id="connect-panel">
+    <h2>Connect to GitHub</h2>
+    <p class="hint">
+      This admin panel edits <code>data/site.json</code> and <code>data/works.json</code> directly in your GitHub
+      repository using the GitHub API — nothing is stored on a server. Create a
+      <strong>fine-grained personal access token</strong> at
+      github.com → Settings → Developer settings → Personal access tokens, scoped only to this repository, with
+      <strong>Contents: Read and write</strong> permission. Your token is only kept in this browser.
+    </p>
+    <div class="field-row">
+      <div class="field">
+        <label for="cfg-owner">Repo owner</label>
+        <input id="cfg-owner" type="text" placeholder="yourusername">
+      </div>
+      <div class="field">
+        <label for="cfg-repo">Repo name</label>
+        <input id="cfg-repo" type="text" placeholder="portfolio">
+      </div>
+      <div class="field">
+        <label for="cfg-branch">Branch</label>
+        <input id="cfg-branch" type="text" placeholder="main" value="main">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="cfg-token">Personal access token</label>
+        <input id="cfg-token" type="password" placeholder="github_pat_...">
+      </div>
+      <div class="field field--checkbox" style="align-self:flex-end;">
+        <input id="cfg-remember" type="checkbox">
+        <label for="cfg-remember" style="text-transform:none;font-weight:600;">Remember token on this device</label>
+      </div>
+    </div>
+    <button class="btn btn--primary" id="connect-btn">Connect</button>
+    <div class="status-msg" id="connect-status"></div>
+  </section>
+
+  <div id="cms-app" class="hidden">
+
+    <div class="tabs">
+      <button data-tab="site" class="active">Site Info</button>
+      <button data-tab="videogames">Video Games</button>
+      <button data-tab="film">Film</button>
+      <button data-tab="mods">Mods</button>
+      <button data-tab="apps">Apps</button>
+    </div>
+
+    <section class="panel tab-panel" data-tab-panel="site">
+      <h2>Brand &amp; contact</h2>
+      <div class="field-row">
+        <div class="field">
+          <label for="site-name">Site name</label>
+          <input id="site-name" type="text">
+        </div>
+        <div class="field">
+          <label for="site-tagline">Tagline</label>
+          <input id="site-tagline" type="text">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="site-email">Contact email</label>
+          <input id="site-email" type="email">
+        </div>
+        <div class="field">
+          <label for="site-kofi">Ko-fi URL</label>
+          <input id="site-kofi" type="url">
+        </div>
+      </div>
+
+      <h2 style="margin-top:20px;">Social links</h2>
+      <div class="socials-list" id="socials-list"></div>
+      <button class="btn btn--ghost btn--small" id="add-social-btn" type="button">+ Add social link</button>
+
+      <div style="margin-top:20px;">
+        <button class="btn btn--primary" id="save-site-btn">Save site info</button>
+        <span class="status-msg" id="site-status"></span>
+      </div>
+    </section>
+
+    <template id="social-row-template">
+      <div class="social-row">
+        <input type="text" class="social-label" placeholder="Label (e.g. Instagram)">
+        <input type="url" class="social-url" placeholder="https://...">
+        <button class="btn btn--danger btn--small remove-social-btn" type="button">Remove</button>
+      </div>
+    </template>
+
+    <template id="category-panel-template">
+      <section class="panel tab-panel hidden">
+        <h2 class="cat-heading"></h2>
+        <div class="entry-list"></div>
+
+        <h2 class="add-entry-heading" style="margin-top:6px;">Add / edit entry</h2>
+        <input type="hidden" class="entry-id">
+        <div class="field-row">
+          <div class="field">
+            <label>Title</label>
+            <input type="text" class="entry-title">
+          </div>
+          <div class="field">
+            <label>Subtitle (role / platform / year)</label>
+            <input type="text" class="entry-subtitle">
+          </div>
+        </div>
+        <div class="field">
+          <label>Description</label>
+          <textarea class="entry-description"></textarea>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label>Project link</label>
+            <input type="url" class="entry-link" placeholder="https://...">
+          </div>
+          <div class="field">
+            <label>Video / embed URL (optional)</label>
+            <input type="url" class="entry-embed" placeholder="https://youtube.com/watch?v=...">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label>Thumbnail image URL</label>
+            <input type="text" class="entry-image" placeholder="assets/img/uploads/...">
+          </div>
+          <div class="field">
+            <label>...or upload an image</label>
+            <input type="file" class="entry-image-file" accept="image/*">
+          </div>
+        </div>
+        <div style="margin-top:10px;">
+          <button class="btn btn--primary save-entry-btn" type="button">Save entry</button>
+          <button class="btn btn--ghost clear-entry-btn" type="button">Clear form</button>
+          <span class="status-msg entry-status"></span>
+        </div>
+      </section>
+    </template>
+
+  </div>
+
+  <p class="disconnected-notice" id="disconnected-notice">Connect to GitHub above to manage your portfolio content.</p>
+
+</main>
+
+<script src="assets/js/github-cms.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>
